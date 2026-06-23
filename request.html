@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request Food</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-body">
+  <div class="page-card">
+    <div class="page-card__header">
+      <p class="eyebrow">Request support</p>
+      <h1>Request food for your community</h1>
+      <p>Tell us what you need and we will help connect you with the right support.</p>
+    </div>
+
+    <form id="requestForm" action="/api/request" method="post">
+      <div class="inputBox">
+        <label>Your Name</label>
+        <input type="text" name="name" placeholder="Enter your name" required>
+      </div>
+
+      <div class="inputBox">
+        <label>Food Needed</label>
+        <input type="text" name="food_needed" placeholder="e.g. Rice, Roti, Packets" required>
+      </div>
+
+      <div class="inputBox">
+        <label>Quantity</label>
+        <input type="number" name="quantity" placeholder="For how many people?" required>
+      </div>
+
+      <div class="inputBox">
+        <label>Location</label>
+        <input type="text" id="location" name="location" placeholder="Enter location" required>
+      </div>
+
+      <div class="inputBox">
+        <label>NGO / Receiver Type</label>
+        <select name="receiver_type" required>
+          <option value="">Select</option>
+          <option>Orphanage</option>
+          <option>Old Age Home</option>
+          <option>NGO</option>
+          <option>Street Distribution</option>
+        </select>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Submit request</button>
+        <a class="back-link" href="index.html">← Back to home</a>
+      </div>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

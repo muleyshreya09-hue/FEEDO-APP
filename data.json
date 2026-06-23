@@ -1,0 +1,24 @@
+{
+  "donations": [
+    {
+      "food_type": "Rice",
+      "quantity": "20",
+      "location": "Mumbai",
+      "expiry": "2030-01-01T10:00"
+    },
+    {
+      "food_type": "roti",
+      "quantity": "10",
+      "location": "kalyan",
+      "expiry": "2026-06-15T19:41"
+    },
+    {
+      "food_type": "roti",
+      "quantity": "10",
+      "location": "kalyan",
+      "expiry": "2026-06-15T00:41"
+    }
+  ],
+  "requests": [],
+  "bhandara": []
+}

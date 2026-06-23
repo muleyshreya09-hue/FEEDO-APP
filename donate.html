@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate Food</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-body">
+  <div class="page-card">
+    <div class="page-card__header">
+      <p class="eyebrow">Donate food</p>
+      <h1>Share surplus meals responsibly</h1>
+      <p>List your extra food and help nearby families receive it while it is still fresh.</p>
+    </div>
+
+    <form id="donateForm" action="/api/donate" method="post">
+      <div class="inputBox">
+        <label>Food Type</label>
+        <input type="text" name="food_type" placeholder="e.g. Rice, Roti, Curry" required>
+      </div>
+
+      <div class="inputBox">
+        <label>Quantity</label>
+        <input type="number" name="quantity" placeholder="No. of people / plates" required>
+      </div>
+
+      <div class="inputBox">
+        <label>Location</label>
+        <input type="text" id="location" name="location" placeholder="Enter your location" required>
+      </div>
+
+      <div class="inputBox">
+        <label>Expiry Time</label>
+        <input type="datetime-local" id="expiry" name="expiry" required>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Donate now</button>
+        <a class="back-link" href="index.html">← Back to home</a>
+      </div>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

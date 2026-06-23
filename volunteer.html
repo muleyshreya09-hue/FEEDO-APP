@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Volunteer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-body">
+  <div class="page-card">
+    <div class="page-card__header">
+      <p class="eyebrow">Volunteer</p>
+      <h1>Join the delivery support team</h1>
+      <p>Your time can make a meaningful difference by helping food move quickly and safely.</p>
+    </div>
+
+    <form id="volunteerForm" action="/api/volunteer" method="post">
+      <div class="inputBox">
+        <label>Your Name</label>
+        <input type="text" name="name" required>
+      </div>
+
+      <div class="inputBox">
+        <label>Pickup Location</label>
+        <input type="text" id="pickup" name="pickup_location" placeholder="Enter pickup point" required>
+      </div>
+
+      <div class="inputBox">
+        <label>Date</label>
+        <input type="date" name="date" required>
+      </div>
+
+      <div class="inputBox">
+        <label>Time Slot</label>
+        <select name="time_slot" required>
+          <option value="">Select</option>
+          <option>Morning</option>
+          <option>Afternoon</option>
+          <option>Evening</option>
+        </select>
+      </div>
+
+      <div class="inputBox">
+        <label>Contact Number</label>
+        <input type="tel" name="contact_number" placeholder="Phone number">
+      </div>
+
+      <div class="inputBox">
+        <label>Upload Proof of Delivery</label>
+        <input type="file" name="proof" accept="image/*">
+      </div>
+
+      <div class="form-actions">
+        <button type="button" class="btn btn-secondary" onclick="openMapVolunteer()">🧭 Open maps</button>
+        <button type="submit" class="btn btn-primary">Confirm volunteer</button>
+        <a class="back-link" href="index.html">← Back to home</a>
+      </div>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

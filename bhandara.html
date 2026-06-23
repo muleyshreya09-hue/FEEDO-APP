@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhandara & Annadan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-body">
+  <div class="page-card">
+    <div class="page-card__header">
+      <p class="eyebrow">Bhandara support</p>
+      <h1>Sponsor a community meal</h1>
+      <p>Support large-scale food distribution and temple food services with a single form.</p>
+    </div>
+
+    <form id="bhandaraForm" action="/api/bhandara" method="post">
+      <div class="inputBox">
+        <label>Your Name</label>
+        <input type="text" name="name" required>
+      </div>
+
+      <div class="inputBox">
+        <label>Number of People</label>
+        <select id="people" name="people" required>
+          <option value="">Select</option>
+          <option value="50">50 people</option>
+          <option value="100">100 people</option>
+          <option value="200">200 people</option>
+          <option value="500">500 people</option>
+          <option value="1000">1000 people</option>
+        </select>
+      </div>
+
+      <div class="inputBox">
+        <label>Total Amount (₹)</label>
+        <input type="text" id="amount" name="amount" readonly placeholder="Auto calculated">
+      </div>
+
+      <div class="inputBox">
+        <label>Bhandara Location</label>
+        <input type="text" id="bhandaraLocation" name="location" placeholder="Enter location" required>
+      </div>
+
+      <div class="form-actions">
+        <button type="button" class="btn btn-secondary" onclick="openMapBhandara()">📍 View location</button>
+        <button type="submit" class="btn btn-primary">Donate now</button>
+      </div>
+    </form>
+
+    <div class="page-card__header" style="margin-top: 24px;">
+      <p class="eyebrow">Annadan</p>
+      <h1>Support temple food services</h1>
+      <p>Help fund daily meals for visitors and communities.</p>
+    </div>
+
+    <div class="form-actions">
+      <button class="btn btn-secondary" onclick="annadan()">Donate food or money</button>
+      <a class="back-link" href="index.html">← Back to home</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
